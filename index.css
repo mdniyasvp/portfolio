@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #06141B;
+  color: #CCD0CF;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.navbar {
+  background-color: #06141B;
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+}
+.navbar a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #CCD0CF;
+  transition: 0.3s;
+}
+.navbar a.active {
+  color: #00d9ff;
+  text-shadow: 0 0 10px #00d9ff, 0 0 20px #00d9ff;
+}
+
+.hero {
+  padding-top: 80px;
+  text-align: left;
+}
+.hero-text { text-align: left; }
+.hero-image img {
+  max-width: 320px;
+  border-radius: 20%;
+  border: 1px solid #00d9ff;
+  box-shadow: 0 0 0px #00d9ff;
+  animation: float 4s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.hero-text .btn {
+  background-color: #00d9ff;
+  color: #06141B;
+  font-weight: bold;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 15px #00d9ff, 0 0 25px #00d9ff;
+}
+.hero-text .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00d9ff, 0 0 40px #00d9ff;
+}
+
+.skills .bar {
+  margin: 15px 0;
+  background: #1a2a33;
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+}
+.skills .bar span {
+  display: block;
+  height: 20px;
+  background: linear-gradient(90deg, #00d9ff, #217dbb);
+  width: 0;
+  transition: width 1s ease;
+}
+.skills .bar:hover span { filter: brightness(120%); }
+
+.contact a {
+  margin: 10px;
+  font-size: 2rem;
+  color: #CCD0CF;
+  transition: 0.3s;
+}
+.contact a:hover {
+  color: #00d9ff;
+  transform: scale(1.2);
+}
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+  background: #00d9ff;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00d9ff;
+  z-index: 1000;
+}
+
+.animate-left { opacity: 0; transform: translateX(-50px); transition: 0.8s; }
+.animate-right { opacity: 0; transform: translateX(50px); transition: 0.8s; }
+.animate-up { opacity: 0; transform: translateY(50px); transition: 0.8s; }
+.show { opacity: 1; transform: translateX(0) translateY(0); }
